@@ -47,7 +47,8 @@ button {
 .app-shell {
   display: grid;
   grid-template-columns: 300px minmax(0, 1fr);
-  min-height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
 }
 
 .sidebar {
@@ -55,6 +56,7 @@ button {
   flex-direction: column;
   gap: 24px;
   padding: 28px;
+  overflow-y: auto;
   border-right: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.72);
   backdrop-filter: blur(18px);
@@ -240,16 +242,28 @@ button {
 }
 
 .content {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
-  padding: 28px clamp(18px, 4vw, 56px) 48px;
+  height: 100%;
+  overflow: hidden;
 }
 
 .view {
-  margin-top: 0;
+  flex: 1;
+  min-height: 0;
+  padding: 28px clamp(18px, 4vw, 56px) 48px;
+  overflow-y: auto;
+}
+
+#dialogView {
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
 }
 
 .is-hidden {
-  display: none;
+  display: none !important;
 }
 
 .section-heading {
@@ -282,9 +296,101 @@ button {
   color: var(--accent-strong);
 }
 
+.dialog-body {
+  overflow-y: scroll;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 20px;
+  align-items: start;
+  flex: 1;
+  min-height: 0;
+  padding: 24px clamp(18px, 4vw, 56px) 48px;
+}
+
 .dialog-list {
   gap: 24px;
+  min-width: 0;
 }
+
+.dialog-aside {
+  position: sticky;
+  top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.aside-illustration {
+  width: 100%;
+  aspect-ratio: 3 / 5;
+  overflow: hidden;
+  border-radius: 12px;
+  background:
+    linear-gradient(145deg, rgba(22, 115, 107, 0.12), rgba(195, 91, 54, 0.1)),
+    #edf3f1;
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 36px rgba(57, 91, 99, 0.1);
+}
+
+.aside-illustration img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.aside-mood {
+  padding: 14px 16px 16px;
+  border: 1px solid rgba(84, 201, 217, 0.2);
+  border-radius: 10px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(236, 249, 251, 0.5));
+  box-shadow: 0 8px 22px rgba(57, 91, 99, 0.07);
+  backdrop-filter: blur(10px);
+}
+
+.mood-title {
+  margin-bottom: 10px;
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.mood-ratings {
+  display: grid;
+  gap: 7px;
+}
+
+.mood-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mood-name {
+  width: 52px;
+  flex-shrink: 0;
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.mood-hearts {
+  display: flex;
+  gap: 2px;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.mood-heart-pink  { color: #f08ab2; }
+.mood-heart-green { color: #54bd8e; }
+.mood-heart-blue  { color: #5ca8f2; }
+.mood-heart-yellow{ color: #f0c64d; }
+.mood-heart-empty { color: rgba(200, 200, 200, 0.5); }
+
 
 .dialog-block {
   position: relative;
@@ -330,7 +436,11 @@ button {
   grid-template-columns: minmax(0, 1fr) minmax(220px, 320px) auto;
   align-items: end;
   gap: 18px;
-  margin-bottom: 22px;
+  flex-shrink: 0;
+  padding: 20px clamp(18px, 4vw, 56px) 16px;
+  border-bottom: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
 }
 
 .dialog-topbar .section-heading {
@@ -411,11 +521,18 @@ button {
   content: "";
 }
 
-.option-level {
+.option-level-group {
   z-index: 1;
   display: flex;
-  width: 24px;
-  min-width: 24px;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 2px;
+}
+
+.option-level {
+  display: flex;
+  width: 22px;
+  min-width: 22px;
   align-items: center;
   justify-content: center;
   color: rgba(239, 158, 189, 0.25);
@@ -485,6 +602,23 @@ button {
       linear-gradient(120deg, rgba(84, 201, 217, 0.18), transparent 56%),
       linear-gradient(315deg, rgba(243, 169, 200, 0.2), transparent 48%),
       var(--bg);
+  }
+
+    /* 隐藏立绘 */
+  .aside-illustration {
+    display: none;
+  }
+
+  /* 整体布局改为纵向 */
+  .dialog-body {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  /* 心情卡片移到上方，取消 sticky */
+  .dialog-aside {
+    position: static;
+    order: -1;
   }
 
   .app-shell {
