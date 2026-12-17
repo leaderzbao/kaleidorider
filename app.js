@@ -145,8 +145,8 @@
     const b = e.target.closest("[data-scene]");
     if (b) selectScene(b.dataset.scene);
   });
-  el.roleSearch.addEventListener("input", U.onFrame((v) => { state.roleQuery = v; renderRoles(); }));
-  el.dialogSearch.addEventListener("input", U.onFrame((v) => { state.dialogQuery = v; renderDialogs(); }));
+  el.roleSearch.addEventListener("input", U.onFrame((e) => { state.roleQuery = e.target.value; renderRoles(); }));
+  el.dialogSearch.addEventListener("input", U.onFrame((e) => { state.dialogQuery = e.target.value; renderDialogs(); }));
   el.backToScenes.addEventListener("click", goBack);
   window.addEventListener("hashchange", () => {
     applyRoute();
