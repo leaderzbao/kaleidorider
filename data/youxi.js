@@ -1,4 +1,5 @@
-const youxiRole = {
+/* 游希 */
+KR.data.push({
   id: "youxi",
   name: "游希",
   avatar: "./static/list/youxi.png",
@@ -14,94 +15,94 @@ const youxiRole = {
       id: "commercial-plaza",
       name: "商业广场",
       dialogs: [
-          [
-            { text: "冲......出去?", level: ["-"] },
-            { text: "分享一件不大的外套", level: ["green"] },
-            { text: "一起等待雨停", level: ["-"] },
-          ],
-          [
-            { text: "好茶,我笑纳了", level: ["green"] },
-            { text: "好眼熟的......装修风格?", level: ["blue"] },
-            { text: "面对面坐下", level: ["pink"] },
-          ],
-          [
-            { text: "和游希聊聊小动物", level: ["-"] },
-            { text: "一起试着放风筝", level: ["-"] },
-            { text: "该出发了......吗?", level: ["green"] },
-          ],
-          [
-            { text: "先喝一口解渴", level: ["blue"] },
-            { text: "按游希的心意行事", level: ["green"] },
-            { text: "游希和奶泡猫咪的相似度是......", level: ["yellow"] },
-          ],
-          [
-            { text: "选择传统风味", level: ["-"] },
-            { text: "点一杯减糖版本", level: ["green"] },
-            { text: "试试砂糖多多版本", level: ["-"] },
-          ],
-          [
-            { text: "帮游希挑一个", level: ["green"] },
-            { text: "旁观游希挑选", level: ["yellow"] },
-            { text: "什么?给我挑?", level: ["pink"] },
-          ],
-          [
-            { text: "一盆多肉植物", level: ["green"] },
-            { text: "一袋神秘花种", level: ["yellow"] },
-            { text: "一盆新鲜生菜", level: ["pink"] },
-          ],
-          [
-            { text: "跳舞机,合作模式", level: ["pink"] },
-            { text: "战斗吧!跳舞机,对决模式", level: ["yellow"] },
-            { text: "见好就收,试一把撤退", level: ["blue"] },
-          ],
-          [
-            { text: "试试香水", level: ["-"] },
-            { text: "一起体验面膜", level: ["pink"] },
-            { text: "万能六合一乳霜......?", level: ["yellow"] },
-          ],
-          [
-            { text: "'超级神厨'厨具套餐", level: ["blue"] },
-            { text: "电动加热泡面锅", level: ["pink"] },
-            { text: "万用小煮锅和超洁净洗碗海绵", level: ["green"] },
-          ],
-          [
-            { text: "可爱猫猫盐", level: ["green"] },
-            { text: "特浓咖啡膏", level: ["pink"] },
-            { text: "精品胡椒粉", level: ["blue"] },
-          ],
-          [
-            { text: "高难度动作游戏", level: ["-"] },
-            { text: "休闲探索游戏", level: ["green"] },
-            { text: "竞速机车游戏", level: ["pink"] },
-          ],
-          [
-            { text: "鼓励她亲手扭", level: ["green"] },
-            { text: "所以,我出手了!", level: ["pink"] },
-            { text: "让对方扭一个吧", level: ["-"] },
-          ],
-          [
-            { text: "'好好吃饭'碗勺套组", level: ["yellow"] },
-            { text: "防猫咪茶杯", level: ["pink"] },
-            { text: "搞怪青蛙陶瓷吸管", level: ["-"] },
-          ],
-          [
-            { text: "看向游希", level: ["green"] },
-            { text: "感慨餐厅华丽高端!", level: ["yellow"] },
-            { text: "大快朵颐享用美食", level: ["pink"] },
-          ],
-          [
-            { text: "慢节奏纪录片", level: ["-"] },
-            { text: "牛仔纪录片", level: ["-"] },
-            { text: "经典恐怖片", level: ["blue"] },
-          ],
-          [
-            { text: "一起荡秋千", level: ["green"] },
-            { text: "帮游希推秋千", level: ["pink"] },
-            { text: "坐在秋千上看落日", level: ["blue"] },
-          ],
+        [
+          { text: "冲......出去?", level: ["-"] },
+          { text: "分享一件不大的外套", level: ["green"] },
+          { text: "一起等待雨停", level: ["-"] },
+        ],
+        [
+          { text: "好茶,我笑纳了", level: ["green"] },
+          { text: "好眼熟的......装修风格?", level: ["blue"] },
+          { text: "面对面坐下", level: ["pink"] },
+        ],
+        [
+          { text: "和游希聊聊小动物", level: ["-"] },
+          { text: "一起试着放风筝", level: ["-"] },
+          { text: "该出发了......吗?", level: ["green"] },
+        ],
+        [
+          { text: "先喝一口解渴", level: ["blue"] },
+          { text: "按游希的心意行事", level: ["green"] },
+          { text: "游希和奶泡猫咪的相似度是......", level: ["yellow"] },
+        ],
+        [
+          { text: "选择传统风味", level: ["-"] },
+          { text: "点一杯减糖版本", level: ["green"] },
+          { text: "试试砂糖多多版本", level: ["-"] },
+        ],
+        [
+          { text: "帮游希挑一个", level: ["green"] },
+          { text: "旁观游希挑选", level: ["yellow"] },
+          { text: "什么?给我挑?", level: ["pink"] },
+        ],
+        [
+          { text: "一盆多肉植物", level: ["green"] },
+          { text: "一袋神秘花种", level: ["yellow"] },
+          { text: "一盆新鲜生菜", level: ["pink"] },
+        ],
+        [
+          { text: "跳舞机,合作模式", level: ["pink"] },
+          { text: "战斗吧!跳舞机,对决模式", level: ["yellow"] },
+          { text: "见好就收,试一把撤退", level: ["blue"] },
+        ],
+        [
+          { text: "试试香水", level: ["-"] },
+          { text: "一起体验面膜", level: ["pink"] },
+          { text: "万能六合一乳霜......?", level: ["yellow"] },
+        ],
+        [
+          { text: "'超级神厨'厨具套餐", level: ["blue"] },
+          { text: "电动加热泡面锅", level: ["pink"] },
+          { text: "万用小煮锅和超洁净洗碗海绵", level: ["green"] },
+        ],
+        [
+          { text: "可爱猫猫盐", level: ["green"] },
+          { text: "特浓咖啡膏", level: ["pink"] },
+          { text: "精品胡椒粉", level: ["blue"] },
+        ],
+        [
+          { text: "高难度动作游戏", level: ["-"] },
+          { text: "休闲探索游戏", level: ["green"] },
+          { text: "竞速机车游戏", level: ["pink"] },
+        ],
+        [
+          { text: "鼓励她亲手扭", level: ["green"] },
+          { text: "所以,我出手了!", level: ["pink"] },
+          { text: "让对方扭一个吧", level: ["-"] },
+        ],
+        [
+          { text: "'好好吃饭'碗勺套组", level: ["yellow"] },
+          { text: "防猫咪茶杯", level: ["pink"] },
+          { text: "搞怪青蛙陶瓷吸管", level: ["-"] },
+        ],
+        [
+          { text: "看向游希", level: ["green"] },
+          { text: "感慨餐厅华丽高端!", level: ["yellow"] },
+          { text: "大快朵颐享用美食", level: ["pink"] },
+        ],
+        [
+          { text: "慢节奏纪录片", level: ["-"] },
+          { text: "牛仔纪录片", level: ["-"] },
+          { text: "经典恐怖片", level: ["blue"] },
+        ],
+        [
+          { text: "一起荡秋千", level: ["green"] },
+          { text: "帮游希推秋千", level: ["pink"] },
+          { text: "坐在秋千上看落日", level: ["blue"] },
+        ],
       ],
     },
-   {
+    {
       id: "retro-street",
       name: "复古街",
       dialogs: [
@@ -185,7 +186,7 @@ const youxiRole = {
           { text: "不使用,讨论琴", level: ["green"] },
           { text: "让游希弹一首曲子", level: ["pink"] },
         ],
-      ]
+      ],
     },
     {
       id: "amusement-park",
@@ -289,5 +290,4 @@ const youxiRole = {
       ],
     }
   ],
-};
-
+});

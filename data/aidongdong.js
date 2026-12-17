@@ -1,4 +1,5 @@
-const aidongdongRole = {
+/* 艾冻冻 */
+KR.data.push({
   id: "aidongdong",
   name: "艾冻冻",
   avatar: "./static/list/aidongdong.png",
@@ -14,87 +15,87 @@ const aidongdongRole = {
       id: "shopping-plaza",
       name: "商业广场",
       dialogs: [
-          [
-            { text: "授人以鱼不如授人以渔", level: ["-"] },
-            { text: "把自己的给孩子", level: ["-"] },
-            { text: "她是怎么想的呢?", level: ["pink"] },
-          ],
-          [
-            { text: "塞翁失马,改日再来", level: ["blue"] },
-            { text: "全力奔跑", level: ["-"] },
-            { text: "事已至此,悠闲地走吧!", level: ["green"] },
-          ],
-          [
-            { text: "装成路人与她聊天", level: ["blue"] },
-            { text: "陪她一起看", level: ["pink"] },
-            { text: "咕咕咕,咕咕", level: ["green"] },
-          ],
-          [
-            { text: "是理想的爱", level: ["pink"] },
-            { text: "是......是什么呢?", level: ["-"] },
-            { text: "花语并不重要", level: ["blue"] },
-          ],
-          [
-            { text: "故意射偏", level: ["yellow"] },
-            { text: "全力以赴", level: ["pink"] },
-            { text: "那就,只赢一点点?", level: ["green"] },
-          ],
-          [
-            { text: "浅浅示范", level: ["blue"] },
-            { text: "亲手执教", level: ["pink"] },
-            { text: "其实,我也不会......", level: ["green"] },
-          ],
-          [
-            { text: "指导她抓娃娃", level: ["yellow"] },
-            { text: "亲自抓娃娃", level: ["green"] },
-            { text: "先投数枚硬币在抓", level: ["blue"] },
-          ],
-          [
-            { text: "镜头对准她", level: ["-"] },
-            { text: "美少女与美食,一起拍下来吧", level: ["green"] },
-            { text: "既然是芭菲的照片,那不如就只拍芭菲?", level: ["blue"] },
-          ],
-          [
-            { text: "哎呀,案件好像......", level: ["green"] },
-            { text: "迅速通过!", level: ["yellow"] },
-            { text: "痛击我的队友?", level: ["pink"] },
-          ],
-          [
-            { text: "咱们冻冻这个年纪,还是多吃蔬菜", level: ["blue"] },
-            { text: "方便就是最好的,来点速食!", level: ["yellow"] },
-            { text: "天大地大,零食最大", level: ["green"] },
-          ],
-          [
-            { text: "我会与你签订契约", level: ["pink"] },
-            { text: "即使我们是宿命的敌人?", level: ["-"] },
-            { text: "......这时候要接什么台词来着?", level: ["blue"] },
-          ],
-          [
-            { text: "当然是一口吃掉", level: ["yellow"] },
-            { text: "接过叉子", level: ["green"] },
-            { text: "叉另一颗圣女果给她", level: ["pink"] },
-          ],
-          [
-            { text: "吃大块的", level: ["yellow"] },
-            { text: "吃小块的", level: ["-"] },
-            { text: "冻口夺食,我全都要!?", level: ["blue"] },
-          ],
-          [
-            { text: "增加小料分量", level: ["pink"] },
-            { text: "增加口味品种", level: ["green"] },
-            { text: "开展特别活动", level: ["blue"] },
-          ],
-          [
-            { text: "在看这座城市", level: ["green"] },
-            { text: "在看你", level: ["pink"] },
-            { text: "我也目不暇接?", level: ["yellow"] },
-          ],
-          [
-            { text: "与艾冻冻并肩作战", level: ["yellow"] },
-            { text: "当然是尽全力救她", level: ["-"] },
-            { text: "奔赴终点,替她赢下游戏", level: ["blue"] },
-          ],
-      ]
+        [
+          { text: "授人以鱼不如授人以渔", level: ["-"] },
+          { text: "把自己的给孩子", level: ["-"] },
+          { text: "她是怎么想的呢?", level: ["pink"] },
+        ],
+        [
+          { text: "塞翁失马,改日再来", level: ["blue"] },
+          { text: "全力奔跑", level: ["-"] },
+          { text: "事已至此,悠闲地走吧!", level: ["green"] },
+        ],
+        [
+          { text: "装成路人与她聊天", level: ["blue"] },
+          { text: "陪她一起看", level: ["pink"] },
+          { text: "咕咕咕,咕咕", level: ["green"] },
+        ],
+        [
+          { text: "是理想的爱", level: ["pink"] },
+          { text: "是......是什么呢?", level: ["-"] },
+          { text: "花语并不重要", level: ["blue"] },
+        ],
+        [
+          { text: "故意射偏", level: ["yellow"] },
+          { text: "全力以赴", level: ["pink"] },
+          { text: "那就,只赢一点点?", level: ["green"] },
+        ],
+        [
+          { text: "浅浅示范", level: ["blue"] },
+          { text: "亲手执教", level: ["pink"] },
+          { text: "其实,我也不会......", level: ["green"] },
+        ],
+        [
+          { text: "指导她抓娃娃", level: ["yellow"] },
+          { text: "亲自抓娃娃", level: ["green"] },
+          { text: "先投数枚硬币在抓", level: ["blue"] },
+        ],
+        [
+          { text: "镜头对准她", level: ["-"] },
+          { text: "美少女与美食,一起拍下来吧", level: ["green"] },
+          { text: "既然是芭菲的照片,那不如就只拍芭菲?", level: ["blue"] },
+        ],
+        [
+          { text: "哎呀,案件好像......", level: ["green"] },
+          { text: "迅速通过!", level: ["yellow"] },
+          { text: "痛击我的队友?", level: ["pink"] },
+        ],
+        [
+          { text: "咱们冻冻这个年纪,还是多吃蔬菜", level: ["blue"] },
+          { text: "方便就是最好的,来点速食!", level: ["yellow"] },
+          { text: "天大地大,零食最大", level: ["green"] },
+        ],
+        [
+          { text: "我会与你签订契约", level: ["pink"] },
+          { text: "即使我们是宿命的敌人?", level: ["-"] },
+          { text: "......这时候要接什么台词来着?", level: ["blue"] },
+        ],
+        [
+          { text: "当然是一口吃掉", level: ["yellow"] },
+          { text: "接过叉子", level: ["green"] },
+          { text: "叉另一颗圣女果给她", level: ["pink"] },
+        ],
+        [
+          { text: "吃大块的", level: ["yellow"] },
+          { text: "吃小块的", level: ["-"] },
+          { text: "冻口夺食,我全都要!?", level: ["blue"] },
+        ],
+        [
+          { text: "增加小料分量", level: ["pink"] },
+          { text: "增加口味品种", level: ["green"] },
+          { text: "开展特别活动", level: ["blue"] },
+        ],
+        [
+          { text: "在看这座城市", level: ["green"] },
+          { text: "在看你", level: ["pink"] },
+          { text: "我也目不暇接?", level: ["yellow"] },
+        ],
+        [
+          { text: "与艾冻冻并肩作战", level: ["yellow"] },
+          { text: "当然是尽全力救她", level: ["-"] },
+          { text: "奔赴终点,替她赢下游戏", level: ["blue"] },
+        ],
+      ],
     },
     {
       id: "aquarium",
@@ -157,7 +158,7 @@ const aidongdongRole = {
         ],
         [
           { text: "像呆呆的海豹", level: ["green"] },
-          { text: "像活泼的海报", level: ["pink"] },
+          { text: "像活泼的海豹", level: ["pink"] },
           { text: "像有力的北极熊", level: ["yellow"] },
         ],
         [
@@ -195,7 +196,7 @@ const aidongdongRole = {
           { text: "我不会做梦", level: ["blue"] },
           { text: "想和你在一个梦中", level: ["pink"] },
         ],
-      ]
+      ],
     },
     {
       id: "amusement-park",
@@ -295,8 +296,8 @@ const aidongdongRole = {
           { text: "提起旋转木马......", level: ["-"] },
           { text: "关于摩天轮......", level: ["green"] },
           { text: "说到鬼屋......", level: ["yellow"] },
-        ], 
+        ],
       ],
-    },
+    }
   ],
-};
+});

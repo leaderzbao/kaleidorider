@@ -1,4 +1,5 @@
-const nanaRole = {
+/* 娜娜 */
+KR.data.push({
   id: "nana",
   name: "娜娜",
   avatar: "./static/list/nana.png",
@@ -94,7 +95,7 @@ const nanaRole = {
           { text: "投喂周围的鸽子", level: ["pink"] },
           { text: "一起来倒数吧", level: ["green"] },
         ],
-      ]
+      ],
     },
     {
       id: "amusement-park",
@@ -185,7 +186,7 @@ const nanaRole = {
           { text: "用玩笑缓和气氛", level: ["-"] },
           { text: "顺势提议换一条人少的路", level: ["blue"] },
         ],
-       ]
+      ],
     },
     {
       id: "aquarium",
@@ -197,7 +198,7 @@ const nanaRole = {
           { text: "询问女孩的生活情况", level: ["pink","green"] },
         ],
         [
-          { text: "魔鬼鱼遮阳棚", level: ["green", "yellow"] },
+          { text: "魔鬼鱼遮阳棚", level: ["green","yellow"] },
           { text: "珊瑚礁长椅", level: ["-"] },
           { text: "远在天边,近在......", level: ["pink"] },
         ],
@@ -261,14 +262,14 @@ const nanaRole = {
           { text: "拥挤的鱼群", level: ["blue","green"] },
         ],
         [
-          { text: "独自度过", level: ["pink", "green"] },
-          { text: "与你一起", level: ["pink", "green"] },
+          { text: "独自度过", level: ["pink","green"] },
+          { text: "与你一起", level: ["pink","green"] },
           { text: "没想过这种事", level: ["blue"] },
         ],
         [
           { text: "站在原地等她", level: ["-"] },
           { text: "去服务站广播找人", level: ["-"] },
-          { text: "前往最近的地标处", level: ["pink", "green"] },
+          { text: "前往最近的地标处", level: ["pink","green"] },
         ],
         [
           { text: "和她抢毯子", level: ["pink","yellow"] },
@@ -277,14 +278,14 @@ const nanaRole = {
         ],
         [
           { text: "静静地陪在她的身边", level: ["pink"] },
-          { text: "拉住她的手", level: ["green", "yellow"] },
+          { text: "拉住她的手", level: ["green","yellow"] },
           { text: "询问她是否需要纸巾", level: ["-"] },
         ],
         [
           { text: "张开双臂", level: ["pink"] },
-          { text: "向她伸出手", level: ["green", "pink"] },
+          { text: "向她伸出手", level: ["green","pink"] },
         ],
-      ]
+      ],
     }
- ]
-}
+  ],
+});

@@ -1,84 +1,91 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="light" />
-    <meta name="theme-color" content="#eef4f4" />
-    <meta name="description" content="追逐卡蕾多角色心情表：按角色与场景查询对话选项与心情喜好。" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26' fill='%23ef3b77'%3E%E2%99%A5%3C/text%3E%3C/svg%3E" />
-    <title>追逐卡蕾多</title>
-    <link rel="stylesheet" href="styles.css" />
-    <!-- defer：并行下载，DOM 解析完成后按序执行，不阻塞首屏 -->
-    <script defer src="data/youxi.js"></script>
-    <script defer src="data/nana.js"></script>
-    <script defer src="data/aidongdong.js"></script>
-    <script defer src="data/misiti.js"></script>
-    <script defer src="data/puluomi.js"></script>
-    <script defer src="data/yajizi.js"></script>
-    <script defer src="app.js"></script>
-  </head>
-  <body>
-    <main class="app-shell">
-      <aside class="sidebar">
-        <div class="brand">
-          <div class="brand-logo" aria-label="追逐卡蕾多">
-            <span class="brand-en">KALEIDORIDER</span>
-            <span class="brand-cn">
-              <span>追逐</span><span class="brand-pink">卡蕾多</span>
-            </span>
-          </div>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light" />
+  <meta name="theme-color" content="#eef4f4" />
+  <meta name="description" content="追逐卡蕾多角色心情表：按角色与场景查询对话选项与心情喜好。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26' fill='%23ef3b77'%3E%E2%99%A5%3C/text%3E%3C/svg%3E" />
+  <title>追逐卡蕾多 · 角色心情表</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!--
+    加载顺序（classic defer：并行下载、按文档顺序执行）：
+      utils.js  → 建立 KR 命名空间与工具函数
+      data/*.js → 各角色数据，逐个 push 进 KR.data（顺序即展示顺序）
+      render.js → 规范化数据 + 预计算 + 纯 HTML 构建器
+      app.js    → 状态 / 路由 / 事件 / 启动
+  -->
+  <script defer src="utils.js"></script>
+  <script defer src="data/youxi.js"></script>
+  <script defer src="data/nana.js"></script>
+  <script defer src="data/aidongdong.js"></script>
+  <script defer src="data/misiti.js"></script>
+  <script defer src="data/puluomi.js"></script>
+  <script defer src="data/yajizi.js"></script>
+  <script defer src="render.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo" aria-label="追逐卡蕾多">
+          <span class="brand-en">KALEIDORIDER</span>
+          <span class="brand-cn"><span>追逐</span><span class="brand-pink">卡蕾多</span></span>
         </div>
+      </div>
 
-        <section class="role-panel" aria-labelledby="role-title">
-          <div class="panel-title-row">
-            <h2 id="role-title">角色</h2>
-            <span id="roleCount" class="role-count"></span>
-          </div>
-          <label class="search-box" for="roleSearch">
-            <span aria-hidden="true">⌕</span>
-            <input id="roleSearch" type="search" placeholder="搜索角色" autocomplete="off" />
-          </label>
-          <div id="roleList" class="role-list"></div>
-        </section>
-      </aside>
-
-      <section class="content">
-        <section id="sceneView" class="view">
-          <div class="section-heading">
-            <p id="selectedRoleName">游希</p>
-            <h2>选择场景</h2>
-          </div>
-          <div id="sceneList" class="scene-grid"></div>
-        </section>
-
-        <section id="dialogView" class="view is-hidden">
-          <div class="dialog-topbar">
-            <div class="section-heading">
-              <p id="dialogRoleName">游希</p>
-              <h2 id="dialogSceneName">游乐园</h2>
-            </div>
-            <label class="search-box dialog-search" for="dialogSearch">
-              <span aria-hidden="true">⌕</span>
-              <input id="dialogSearch" type="search" placeholder="搜索对话" autocomplete="off" />
-            </label>
-            <button id="backToScenes" class="back-button" type="button">返回场景</button>
-          </div>
-          <div class="dialog-body">
-            <div id="dialogList" class="dialog-list"></div>
-            <aside class="dialog-aside">
-              <div class="aside-illustration">
-                <img id="asideIllustration" alt="" width="560" height="934" decoding="async" />
-              </div>
-              <div class="aside-mood">
-                <div class="mood-title">心情喜好</div>
-                <div id="moodRatings" class="mood-ratings"></div>
-              </div>
-            </aside>
-          </div>
-        </section>
+      <section class="role-panel" aria-labelledby="role-title">
+        <div class="panel-title-row">
+          <h2 id="role-title">角色</h2>
+          <span id="roleCount" class="role-count"></span>
+        </div>
+        <label class="search-box" for="roleSearch">
+          <span aria-hidden="true">⌕</span>
+          <input id="roleSearch" type="search" placeholder="搜索角色" autocomplete="off" />
+        </label>
+        <div id="roleList" class="role-list"></div>
       </section>
-    </main>
+    </aside>
 
-  </body>
+    <section class="content">
+      <section id="sceneView" class="view">
+        <div class="section-heading">
+          <p id="selectedRoleName">游希</p>
+          <h2>选择场景</h2>
+        </div>
+        <div id="sceneList" class="scene-grid"></div>
+      </section>
+
+      <section id="dialogView" class="view is-hidden">
+        <div class="dialog-topbar">
+          <div class="section-heading">
+            <p id="dialogRoleName">游希</p>
+            <h2 id="dialogSceneName">游乐园</h2>
+          </div>
+          <label class="search-box dialog-search" for="dialogSearch">
+            <span aria-hidden="true">⌕</span>
+            <input id="dialogSearch" type="search" placeholder="搜索对话" autocomplete="off" />
+          </label>
+          <button id="backToScenes" class="back-button" type="button">返回场景</button>
+        </div>
+        <div class="dialog-body">
+          <div id="dialogList" class="dialog-list"></div>
+          <aside class="dialog-aside">
+            <div class="aside-illustration">
+              <img id="asideIllustration" alt="" width="560" height="934" decoding="async" />
+            </div>
+            <div class="aside-mood">
+              <div class="mood-title">心情喜好</div>
+              <div id="moodRatings" class="mood-ratings"></div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <noscript><div class="empty-state">此页面需要启用 JavaScript 才能查看。</div></noscript>
+</body>
 </html>

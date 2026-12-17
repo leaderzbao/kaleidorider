@@ -1,4 +1,5 @@
-const pulomiRole = {
+/* 普罗米 */
+KR.data.push({
   id: "puluomi",
   name: "普罗米",
   avatar: "./static/list/puluomi.png",
@@ -104,8 +105,8 @@ const pulomiRole = {
           { text: "选择并排的两只木马", level: ["yellow"] },
           { text: "让普罗米先选", level: ["green"] },
         ],
-      ]
-    },  
+      ],
+    },
     {
       id: "outdoor",
       name: "户外",
@@ -149,7 +150,7 @@ const pulomiRole = {
           { text: "迟疑地道谢", level: ["-"] },
           { text: "为什么是石头?", level: ["green"] },
           { text: "索要更多石头", level: ["-"] },
-        ], 
+        ],
         [
           { text: "交给附近的工作人员", level: ["-"] },
           { text: "放回窝里", level: ["blue"] },
@@ -205,7 +206,7 @@ const pulomiRole = {
           { text: "教她辨认花朵的种类", level: ["green"] },
           { text: "将叶子盖在她的脸上", level: ["yellow"] },
         ],
-      ]
+      ],
     },
     {
       id: "aquarium",
@@ -227,7 +228,7 @@ const pulomiRole = {
           { text: "临时抱佛脚,再补点观光策略", level: ["green"] },
         ],
         [
-          { text: "魔鬼鱼遮阳棚", level: ["pink", "green"] },
+          { text: "魔鬼鱼遮阳棚", level: ["pink","green"] },
           { text: "珊瑚礁长椅", level: ["-"] },
           { text: "小鲨鱼垃圾桶", level: ["-"] },
         ],
@@ -248,17 +249,17 @@ const pulomiRole = {
         ],
         [
           { text: "把手伸进去", level: ["yellow","blue"] },
-          { text: "求助地看向普罗米", level: ["pink","green"] }
+          { text: "求助地看向普罗米", level: ["pink","green"] },
         ],
         [
           { text: "饲养员的潜水装备", level: ["pink","green"] },
           { text: "投喂的食物", level: ["yellow","blue"] },
-          { text: "拥挤的鱼群", level: ["pink","yellow"] }
+          { text: "拥挤的鱼群", level: ["pink","yellow"] },
         ],
         [
-          { text: "虽然不知道发生了什么，但总之道歉就对了", level: ["grren","blue"] },
+          { text: "虽然不知道发生了什么，但总之道歉就对了", level: ["green","blue"] },
           { text: "用一点美食治愈心情?", level: ["yellow","pink"] },
-          { text: "不想开口的话，用文字交流试试?", level: ["pink","green"] }
+          { text: "不想开口的话，用文字交流试试?", level: ["pink","green"] },
         ],
         [
           { text: "关于白鲸的性格", level: ["blue","green"] },
@@ -272,7 +273,7 @@ const pulomiRole = {
         ],
         [
           { text: "后排划水的斑海豹员工", level: ["green"] },
-          { text: "游在最前方的斑海豹员工", level: ["grren","blue"] },
+          { text: "游在最前方的斑海豹员工", level: ["green","blue"] },
           { text: "缸底细砂间的海星.......等一下,她是装饰品吗?", level: ["pink"] },
         ],
         [
@@ -310,6 +311,6 @@ const pulomiRole = {
           { text: "在想我?", level: ["pink"] },
         ],
       ],
-    },
+    }
   ],
-};
+});

@@ -1,4 +1,5 @@
-const yajiziRole = {
+/* 亚纪子 */
+KR.data.push({
   id: "yajizi",
   name: "亚纪子",
   avatar: "./static/list/yajizi.png",
@@ -99,7 +100,7 @@ const yajiziRole = {
           { text: "共同进入声纹同步仓", level: ["-"] },
           { text: "听听亚纪子对鲸鱼文化的想法", level: ["green"] },
         ],
-      ]
+      ],
     }
-  ]
-}
+  ],
+});

@@ -1,4 +1,5 @@
-const misitiRole = {
+/* 米思媞 */
+KR.data.push({
   id: "misiti",
   name: "米思媞",
   avatar: "./static/list/misiti.png",
@@ -27,7 +28,7 @@ const misitiRole = {
         [
           { text: "我只有这个旧书包......", level: ["blue"] },
           { text: "还是算了吧", level: ["green"] },
-          { text: "讯问米思媞的意见", level: ["pink"] },
+          { text: "询问米思媞的意见", level: ["pink"] },
         ],
         [
           { text: "自己的比较好喝", level: ["yellow"] },
@@ -80,7 +81,7 @@ const misitiRole = {
           { text: "下次再来看下半部吧", level: ["pink"] },
         ],
         [
-          { text: "伤感的旋律", level: ["blue"] }, 
+          { text: "伤感的旋律", level: ["blue"] },
           { text: "明亮的旋律", level: ["pink"] },
           { text: "温柔的告白", level: ["green"] },
         ],
@@ -107,7 +108,7 @@ const misitiRole = {
         [
           { text: "想办法塞给摊主", level: ["blue"] },
           { text: "多买几张,照顾生意", level: ["yellow"] },
-          { text: "手下摊主的好意", level: ["-"] },
+          { text: "收下摊主的好意", level: ["-"] },
         ],
         [
           { text: "写自己和她的名字", level: ["blue"] },
@@ -161,14 +162,14 @@ const misitiRole = {
           { text: "全部交给我就好", level: ["blue"] },
         ],
         [
-          { text: "和米斯媞抽取上下相叠的两张", level: ["pink"] },
+          { text: "和米思媞抽取上下相叠的两张", level: ["pink"] },
           { text: "信手一抽交给命运", level: ["yellow"] },
           { text: "精心选择中间的一张", level: ["blue"] },
         ],
         [
-          { text: "和米斯媞平安健康", level: ["green"] },
-          { text: "和米斯媞所愿皆所成", level: ["yellow"] },
-          { text: "和米斯媞一直在一起", level: ["pink"] },
+          { text: "和米思媞平安健康", level: ["green"] },
+          { text: "和米思媞所愿皆所成", level: ["yellow"] },
+          { text: "和米思媞一直在一起", level: ["pink"] },
         ],
         [
           { text: "尝试观光车项目", level: ["pink"] },
@@ -176,7 +177,7 @@ const misitiRole = {
           { text: "还是自己散步更有趣吧", level: ["blue"] },
         ],
         [
-          { text: "捉住飘落在米斯媞头顶的叶片", level: ["-"] },
+          { text: "捉住飘落在米思媞头顶的叶片", level: ["-"] },
           { text: "寻找四叶草做成的戒指", level: ["blue"] },
           { text: "尝试吹响草叶", level: ["blue"] },
         ],
@@ -193,15 +194,14 @@ const misitiRole = {
         [
           { text: "-.", level: ["-"] },
           { text: "用双眼记录下瞬间", level: ["blue"] },
-          { text: "偷拍身边的米斯媞", level: ["pink"] },
+          { text: "偷拍身边的米思媞", level: ["pink"] },
         ],
         [
           { text: "-", level: ["-"] },
-          { text: "提出和米斯媞一起行动", level: ["green"] },
+          { text: "提出和米思媞一起行动", level: ["green"] },
           { text: "那边的路似乎亮一点......要么我们......", level: ["blue"] },
         ],
-      ]
+      ],
     }
   ],
-};
-
+});
