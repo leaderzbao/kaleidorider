@@ -58,8 +58,8 @@ button {
   padding: 28px;
   overflow-y: auto;
   border-right: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(18px);
+  /* 用不透明底色替代全屏 backdrop-filter：滚动时不再逐帧重算模糊 */
+  background: rgba(255, 255, 255, 0.92);
 }
 
 .brand {
@@ -297,7 +297,7 @@ button {
 }
 
 .dialog-body {
-  overflow-y: scroll;
+  overflow-y: auto;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 280px;
   gap: 20px;
@@ -346,7 +346,6 @@ button {
   background:
     linear-gradient(135deg, rgba(255, 255, 255, 0.72), rgba(236, 249, 251, 0.5));
   box-shadow: 0 8px 22px rgba(57, 91, 99, 0.07);
-  backdrop-filter: blur(10px);
 }
 
 .mood-title {
@@ -393,6 +392,7 @@ button {
 
 
 .dialog-block {
+  /* 不能用 content-visibility：其 paint containment 会裁切掉 translateY(-50%) 溢出的标记徽章 */
   position: relative;
   display: grid;
   padding: 20px 14px 14px 18px;
@@ -439,8 +439,8 @@ button {
   flex-shrink: 0;
   padding: 20px clamp(18px, 4vw, 56px) 16px;
   border-bottom: 1px solid var(--line);
-  background: rgba(255, 255, 255, 0.72);
-  backdrop-filter: blur(14px);
+  /* 同上：固定层用实色底，避免滚动时重复模糊合成 */
+  background: rgba(255, 255, 255, 0.92);
 }
 
 .dialog-topbar .section-heading {
@@ -494,7 +494,6 @@ button {
       rgba(243, 169, 200, 0.12) 5px
     );
   box-shadow: 0 10px 28px rgba(57, 91, 99, 0.1);
-  backdrop-filter: blur(10px);
 }
 
 .dialog-option::before {
