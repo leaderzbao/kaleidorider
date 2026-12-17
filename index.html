@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
-  <meta name="theme-color" content="#eef4f4" />
-  <meta name="description" content="追逐卡蕾多角色心情表：按角色与场景查询对话选项与心情喜好。" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26' fill='%23ef3b77'%3E%E2%99%A5%3C/text%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#e7e9ee" />
+  <meta name="description" content="追逐卡蕾多角色心情表：按角色与场景查询对话选项与心情喜好，为领航员领航。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff2d78'/%3E%3Cstop offset='.5' stop-color='%23a06bff'/%3E%3Cstop offset='1' stop-color='%2339d5ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M16 2l12 7v14l-12 7-12-7V9z' fill='url(%23g)'/%3E%3C/svg%3E" />
   <title>追逐卡蕾多 · 角色心情表</title>
   <link rel="stylesheet" href="styles.css" />
   <!--
@@ -27,18 +27,24 @@
   <script defer src="app.js"></script>
 </head>
 <body>
+  <!-- 背景层：雾中都市插画 + 柔光雾化 -->
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-photo"></div>
+  </div>
+
+  <!-- 顶部导航条 -->
+  <header class="topbar">
+    <div class="topbar-brand">
+      <img class="topbar-logo" src="./static/logo.webp" alt="追逐卡蕾多" width="241" height="126" />
+    </div>
+    <div class="topbar-tag">角色心情喜好表 · <em>为领航员领航</em></div>
+  </header>
+
   <main class="app-shell">
     <aside class="sidebar">
-      <div class="brand">
-        <div class="brand-logo" aria-label="追逐卡蕾多">
-          <span class="brand-en">KALEIDORIDER</span>
-          <span class="brand-cn"><span>追逐</span><span class="brand-pink">卡蕾多</span></span>
-        </div>
-      </div>
-
       <section class="role-panel" aria-labelledby="role-title">
         <div class="panel-title-row">
-          <h2 id="role-title">角色</h2>
+          <h2 id="role-title">骑手少女</h2>
           <span id="roleCount" class="role-count"></span>
         </div>
         <label class="search-box" for="roleSearch">
@@ -60,10 +66,6 @@
 
       <section id="dialogView" class="view is-hidden">
         <div class="dialog-topbar">
-          <div class="section-heading">
-            <p id="dialogRoleName">游希</p>
-            <h2 id="dialogSceneName">游乐园</h2>
-          </div>
           <label class="search-box dialog-search" for="dialogSearch">
             <span aria-hidden="true">⌕</span>
             <input id="dialogSearch" type="search" placeholder="搜索对话" autocomplete="off" />

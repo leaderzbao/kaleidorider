@@ -36,7 +36,10 @@ KR.render = (function () {
   function optionHTML(item, textHTML) {
     const levels = Array.isArray(item.level) ? item.level : [item.level];
     const icons = levels.map(levelIcon).join("");
-    return `<div class="dialog-option"><span class="option-level-group">${icons}</span><span class="option-text">${textHTML || esc(item.text)}</span><span class="option-hearts" aria-hidden="true">♡♡♡</span></div>`;
+    // 取首个有效心情，为选项光条着色（多心情取主色）
+    const first = levels.find((l) => l && l !== "-" && l !== "") || "";
+    const lvCls = first ? ` is-lv-${first}` : "";
+    return `<div class="dialog-option${lvCls}"><span class="option-level-group">${icons}</span><span class="option-text">${textHTML || esc(item.text)}</span><span class="option-hearts" aria-hidden="true">♡♡♡</span></div>`;
   }
 
   function dialogBlock(dialog, i) {

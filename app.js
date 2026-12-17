@@ -19,7 +19,6 @@
     roleList: $("roleList"), roleSearch: $("roleSearch"), roleCount: $("roleCount"),
     sceneList: $("sceneList"), sceneView: $("sceneView"), selectedRoleName: $("selectedRoleName"),
     dialogView: $("dialogView"), dialogList: $("dialogList"), dialogSearch: $("dialogSearch"),
-    dialogRoleName: $("dialogRoleName"), dialogSceneName: $("dialogSceneName"),
     backToScenes: $("backToScenes"), asideIllustration: $("asideIllustration"), moodRatings: $("moodRatings"),
   };
 
@@ -64,8 +63,6 @@
     const role = currentRole();
     const scene = currentScene();
     if (!scene) return;
-    el.dialogRoleName.textContent = role.name;
-    el.dialogSceneName.textContent = scene.name;
     renderAside(role);
 
     if (!scene.dialogs.length) {
