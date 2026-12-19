@@ -12,6 +12,110 @@ KR.data.push({
   ],
   scenes: [
     {
+      id: "aquarium",
+      name: "水族馆",
+      dialogs: [
+        [
+          { text: "她会喜欢吗?", level: ["pink"] },
+          { text: "巴士里似乎也能制作", level: ["-","-"] },
+          { text: "询问女孩的生活情况", level: ["pink","green"] },
+        ],
+        [
+          { text: "魔鬼鱼遮阳棚", level: ["green","yellow"] },
+          { text: "珊瑚礁长椅", level: ["-"] },
+          { text: "远在天边,近在......", level: ["pink"] },
+        ],
+        [
+          { text: "在侧门的咖啡店里享受阳光", level: ["-","-"] },
+          { text: "好像不远处就是儿童游乐区......", level: ["pink","green"] },
+          { text: "临时抱佛脚,再补点观览攻略", level: ["-","-"] },
+        ],
+        [
+          { text: "斥责插队现象", level: ["-","-"] },
+          { text: "优先保护好她", level: ["blue","pink"] },
+          { text: "协助维护秩序", level: ["green"] },
+        ],
+        [
+          { text: "4次", level: ["pink"] },
+          { text: "20余次", level: ["blue"] },
+          { text: "RIDER,我来考考你", level: ["green"] },
+        ],
+        [
+          { text: "制作略单调，但成对的珊瑚钥匙扣", level: ["blue","pink"] },
+          { text: "做工精美，颇有分量的白鲸摆件", level: ["yellow","pink"] },
+          { text: "决一胜负吧，企鹅盲盒", level: ["-"] },
+        ],
+        [
+          { text: "把手伸进去", level: ["pink"] },
+          { text: "求助的看向RIDER......", level: ["blue"] },
+        ],
+        [
+          { text: "转生为两条小鱼", level: ["green"] },
+          { text: "转生为两颗珊瑚", level: ["blue"] },
+          { text: "转生为两粒沙子", level: ["yellow"] },
+        ],
+        [
+          { text: "关于白鲸的性格", level: ["-"] },
+          { text: "关于白鲸的微笑", level: ["pink"] },
+          { text: "关于白鲸的歌声", level: ["pink","green"] },
+        ],
+        [
+          { text: "拍下她打喷嚏时的照片", level: ["yellow"] },
+          { text: "拍下她在热带鱼缸前的照片", level: ["blue"] },
+          { text: "拜托游客拍下两人的合照", level: ["pink"] },
+        ],
+        [
+          { text: "可不能错过海豚表演", level: ["green","yellow"] },
+          { text: "“海底隧道”项目听起来更吸引人", level: ["blue"] },
+          { text: "我是时间管理大师", level: ["-","-"] },
+        ],
+        [
+          { text: "后排划水的斑海豹员工", level: ["yellow"] },
+          { text: "游在最前方的斑海豹员工", level: ["pink"] },
+          { text: "缸底细砂间的海星.......等一下,她是装饰品吗?", level: ["green"] },
+        ],
+        [
+          { text: "领航员,有贼偷东西", level: ["green"] },
+          { text: "领航员,有贼偷小孩", level: ["pink","yellow"] },
+          { text: "领航员,有贼偷女人", level: ["yellow"] },
+        ],
+        [
+          { text: "饲养员的潜水装备", level: ["green"] },
+          { text: "投喂的食物......", level: ["-","-"] },
+          { text: "拥挤的鱼群", level: ["blue","green"] },
+        ],
+        [
+          { text: "独自度过", level: ["pink","green"] },
+          { text: "与你一起", level: ["pink","green"] },
+          { text: "没想过这种事", level: ["blue"] },
+        ],
+        [
+          { text: "站在原地等她", level: ["blue","yellow"] },
+          { text: "去服务站广播找人", level: ["-"] },
+          { text: "前往最近的地标处", level: ["pink","green"] },
+        ],
+        [
+          { text: "和她抢毯子", level: ["pink","yellow"] },
+          { text: "给她盖被子", level: ["green"] },
+          { text: "记录她的睡颜", level: ["yellow"] },
+        ],
+        [
+          { text: "静静地陪在她的身边", level: ["pink"] },
+          { text: "拉住她的手", level: ["green","yellow"] },
+          { text: "询问她是否需要纸巾", level: ["green"] },
+        ],
+        [
+          { text: "张开双臂", level: ["pink"] },
+          { text: "向她伸出手", level: ["green","pink"] },
+        ],
+        [
+          { text: "早已抵达", level: ["green"] },
+          { text: "恰好抵达", level: ["-"] },
+          { text: "难道还没到?", level: ["-"] },
+        ],
+      ],
+    },
+    {
       id: "retro-street",
       name: "复古街",
       dialogs: [
@@ -185,105 +289,6 @@ KR.data.push({
           { text: "坦率承认手有点疼", level: ["green"] },
           { text: "用玩笑缓和气氛", level: ["-"] },
           { text: "顺势提议换一条人少的路", level: ["blue"] },
-        ],
-      ],
-    },
-    {
-      id: "aquarium",
-      name: "水族馆",
-      dialogs: [
-        [
-          { text: "她会喜欢吗?", level: ["pink"] },
-          { text: "巴士里似乎也能制作", level: ["-","-"] },
-          { text: "询问女孩的生活情况", level: ["pink","green"] },
-        ],
-        [
-          { text: "魔鬼鱼遮阳棚", level: ["green","yellow"] },
-          { text: "珊瑚礁长椅", level: ["-"] },
-          { text: "远在天边,近在......", level: ["pink"] },
-        ],
-        [
-          { text: "在侧门的咖啡店里享受阳光", level: ["-","-"] },
-          { text: "好像不远处就是儿童游乐区......", level: ["pink","green"] },
-          { text: "临时抱佛脚,再补点观览攻略", level: ["-","-"] },
-        ],
-        [
-          { text: "斥责插队现象", level: ["-","-"] },
-          { text: "优先保护好她", level: ["blue","pink"] },
-          { text: "协助维护秩序", level: ["green"] },
-        ],
-        [
-          { text: "4次", level: ["pink"] },
-          { text: "20余次", level: ["blue"] },
-          { text: "RIDER,我来考考你", level: ["green"] },
-        ],
-        [
-          { text: "制作略单调，但成对的珊瑚钥匙扣", level: ["blue","pink"] },
-          { text: "做工精美，颇有分量的白鲸摆件", level: ["yellow","pink"] },
-          { text: "决一胜负吧，企鹅盲盒", level: ["-"] },
-        ],
-        [
-          { text: "把手伸进去", level: ["pink"] },
-          { text: "求助的看向RIDER......", level: ["blue"] },
-        ],
-        [
-          { text: "转生为两条小鱼", level: ["green"] },
-          { text: "转生为两颗珊瑚", level: ["blue"] },
-          { text: "转生为两粒沙子", level: ["-"] },
-        ],
-        [
-          { text: "关于白鲸的性格", level: ["-"] },
-          { text: "关于白鲸的微笑", level: ["pink"] },
-          { text: "关于白鲸的歌声", level: ["pink","green"] },
-        ],
-        [
-          { text: "拍下她打喷嚏时的照片", level: ["-"] },
-          { text: "拍下她在热带鱼缸前的照片", level: ["blue"] },
-          { text: "拜托游客拍下两人的合照", level: ["pink"] },
-        ],
-        [
-          { text: "可不能错过海豚表演", level: ["green","yellow"] },
-          { text: "“海底隧道”项目听起来更吸引人", level: ["blue"] },
-          { text: "我是时间管理大师", level: ["-","-"] },
-        ],
-        [
-          { text: "后排划水的斑海豹员工", level: ["yellow"] },
-          { text: "游在最前方的斑海豹员工", level: ["pink"] },
-          { text: "缸底细砂间的海星.......等一下,她是装饰品吗?", level: ["green"] },
-        ],
-        [
-          { text: "领航员,有贼偷东西", level: ["-","-"] },
-          { text: "领航员,有贼偷小孩", level: ["pink","yellow"] },
-          { text: "领航员,有贼偷女人", level: ["yellow"] },
-        ],
-        [
-          { text: "饲养员的潜水装备", level: ["green"] },
-          { text: "投喂的食物......", level: ["-","-"] },
-          { text: "拥挤的鱼群", level: ["blue","green"] },
-        ],
-        [
-          { text: "独自度过", level: ["pink","green"] },
-          { text: "与你一起", level: ["pink","green"] },
-          { text: "没想过这种事", level: ["blue"] },
-        ],
-        [
-          { text: "站在原地等她", level: ["-"] },
-          { text: "去服务站广播找人", level: ["-"] },
-          { text: "前往最近的地标处", level: ["pink","green"] },
-        ],
-        [
-          { text: "和她抢毯子", level: ["pink","yellow"] },
-          { text: "给她盖被子", level: ["-"] },
-          { text: "记录她的睡颜", level: ["-"] },
-        ],
-        [
-          { text: "静静地陪在她的身边", level: ["pink"] },
-          { text: "拉住她的手", level: ["green","yellow"] },
-          { text: "询问她是否需要纸巾", level: ["-"] },
-        ],
-        [
-          { text: "张开双臂", level: ["pink"] },
-          { text: "向她伸出手", level: ["green","pink"] },
         ],
       ],
     }

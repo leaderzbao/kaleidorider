@@ -27,7 +27,7 @@ KR.data.push({
         ],
         [
           { text: "和游希聊聊小动物", level: ["-"] },
-          { text: "一起试着放风筝", level: ["-"] },
+          { text: "一起试着放风筝", level: ["yellow"] },
           { text: "该出发了......吗?", level: ["green"] },
         ],
         [
@@ -36,9 +36,9 @@ KR.data.push({
           { text: "游希和奶泡猫咪的相似度是......", level: ["yellow"] },
         ],
         [
-          { text: "选择传统风味", level: ["-"] },
+          { text: "选择传统风味", level: ["yellow"] },
           { text: "点一杯减糖版本", level: ["green"] },
-          { text: "试试砂糖多多版本", level: ["-"] },
+          { text: "试试砂糖多多版本", level: ["blue"] },
         ],
         [
           { text: "帮游希挑一个", level: ["green"] },
@@ -92,7 +92,7 @@ KR.data.push({
         ],
         [
           { text: "慢节奏纪录片", level: ["-"] },
-          { text: "牛仔纪录片", level: ["-"] },
+          { text: "牛仔公路片", level: ["-"] },
           { text: "经典恐怖片", level: ["blue"] },
         ],
         [
@@ -100,91 +100,15 @@ KR.data.push({
           { text: "帮游希推秋千", level: ["pink"] },
           { text: "坐在秋千上看落日", level: ["blue"] },
         ],
-      ],
-    },
-    {
-      id: "retro-street",
-      name: "复古街",
-      dialogs: [
         [
-          { text: "按照原计划去排队", level: ["-"] },
-          { text: "去街头live", level: ["yellow"] },
-          { text: "分头行动", level: ["-"] },
+          { text: "一捆新鲜的蔬菜", level: ["-"] },
+          { text: "一包小熊饼干", level: ["yellow"] },
+          { text: "一套零食大礼包", level: ["green"] },
         ],
         [
-          { text: "不如听她哼完吧", level: ["yellow"] },
-          { text: "在唱什么呢", level: ["pink"] },
-          { text: "早,游希", level: ["green"] },
-        ],
-        [
-          { text: "就在这摸索", level: ["-"] },
-          { text: "退回原路", level: ["green"] },
-          { text: "另辟蹊径", level: ["-"] },
-        ],
-        [
-          { text: "有些宽大的衬衫", level: ["pink"] },
-          { text: "过长的围巾", level: ["blue"] },
-          { text: "最开始的失败作", level: ["-"] },
-        ],
-        [
-          { text: "询问未来", level: ["-"] },
-          { text: "祝福以后的自己", level: ["blue"] },
-          { text: "聊聊现在的生活", level: ["pink"] },
-        ],
-        [
-          { text: "询问她是否需要休息", level: ["blue"] },
-          { text: "轻轻揽住她", level: ["pink"] },
-          { text: "告诉她说自己累了", level: ["green"] },
-        ],
-        [
-          { text: "怎么办呢,游希老大", level: ["yellow"] },
-          { text: "再买一瓶", level: ["green"] },
-          { text: "向饮料机祈祷吧", level: ["pink"] },
-        ],
-        [
-          { text: "分开坐", level: ["-"] },
-          { text: "同坐一辆", level: ["pink"] },
-          { text: "等游希开口", level: ["green"] },
-        ],
-        [
-          { text: "撕下这些告示", level: ["yellow"] },
-          { text: "在告示上画画", level: ["-"] },
-          { text: "不干涉", level: ["blue"] },
-        ],
-        [
-          { text: "一起拍照", level: ["green"] },
-          { text: "给游希拍一张", level: ["blue"] },
-          { text: "给我拍一张吧,老大", level: ["-"] },
-        ],
-        [
-          { text: "还是自己喝吧", level: ["-"] },
-          { text: "既然只是饮料,那就让游希喝一口?", level: ["yellow"] },
-          { text: "公平起见,分着喝", level: ["-"] },
-        ],
-        [
-          { text: "决战时刻", level: ["green"] },
-          { text: "男女主互相珍视的桥段", level: ["pink"] },
-          { text: "启程的那天", level: ["-"] },
-        ],
-        [
-          { text: "尊重逝者的心愿,烧掉画作", level: ["green"] },
-          { text: "留住这些美丽的创作", level: ["blue"] },
-          { text: "为她烧去新的祝福", level: ["yellow"] },
-        ],
-        [
-          { text: "真心话", level: ["pink"] },
-          { text: "大冒险", level: ["yellow"] },
-          { text: "再来一局猜拳", level: ["-"] },
-        ],
-        [
-          { text: "在一切结束后,平淡的度过一生", level: ["green"] },
-          { text: "会一直向着目标努力下去", level: ["blue"] },
-          { text: "说不定,会回到梦想的起点", level: ["pink"] },
-        ],
-        [
-          { text: "让游希炫技", level: ["yellow"] },
-          { text: "不使用,讨论琴", level: ["green"] },
-          { text: "让游希弹一首曲子", level: ["pink"] },
+          { text: "总之,贴纸便宜又划算", level: ["-"] },
+          { text: "精致的日记本", level: ["green"] },
+          { text: "粘性超强便签条", level: ["-"] },
         ],
       ],
     },
@@ -286,6 +210,92 @@ KR.data.push({
           { text: "带后座的自行车", level: ["blue"] },
           { text: "双人自行车", level: ["pink"] },
           { text: "单人自行车", level: ["yellow"] },
+        ],
+      ],
+    },
+    {
+      id: "retro-street",
+      name: "复古街",
+      dialogs: [
+        [
+          { text: "按照原计划去排队", level: ["-"] },
+          { text: "去街头live", level: ["yellow"] },
+          { text: "分头行动", level: ["-"] },
+        ],
+        [
+          { text: "不如听她哼完吧", level: ["yellow"] },
+          { text: "在唱什么呢", level: ["pink"] },
+          { text: "早,游希", level: ["green"] },
+        ],
+        [
+          { text: "就在这摸索", level: ["-"] },
+          { text: "退回原路", level: ["green"] },
+          { text: "另辟蹊径", level: ["-"] },
+        ],
+        [
+          { text: "有些宽大的衬衫", level: ["pink"] },
+          { text: "过长的围巾", level: ["blue"] },
+          { text: "最开始的失败作", level: ["-"] },
+        ],
+        [
+          { text: "询问未来", level: ["-"] },
+          { text: "祝福以后的自己", level: ["blue"] },
+          { text: "聊聊现在的生活", level: ["pink"] },
+        ],
+        [
+          { text: "询问她是否需要休息", level: ["blue"] },
+          { text: "轻轻揽住她", level: ["pink"] },
+          { text: "告诉她说自己累了", level: ["green"] },
+        ],
+        [
+          { text: "怎么办呢,游希老大", level: ["yellow"] },
+          { text: "再买一瓶", level: ["green"] },
+          { text: "向饮料机祈祷吧", level: ["pink"] },
+        ],
+        [
+          { text: "分开坐", level: ["-"] },
+          { text: "同坐一辆", level: ["pink"] },
+          { text: "等游希开口", level: ["green"] },
+        ],
+        [
+          { text: "撕下这些告示", level: ["yellow"] },
+          { text: "在告示上画画", level: ["-"] },
+          { text: "不干涉", level: ["blue"] },
+        ],
+        [
+          { text: "一起拍照", level: ["green"] },
+          { text: "给游希拍一张", level: ["blue"] },
+          { text: "给我拍一张吧,老大", level: ["-"] },
+        ],
+        [
+          { text: "还是自己喝吧", level: ["-"] },
+          { text: "既然只是饮料,那就让游希喝一口?", level: ["yellow"] },
+          { text: "公平起见,分着喝", level: ["-"] },
+        ],
+        [
+          { text: "决战时刻", level: ["green"] },
+          { text: "男女主互相珍视的桥段", level: ["pink"] },
+          { text: "启程的那天", level: ["-"] },
+        ],
+        [
+          { text: "尊重逝者的心愿,烧掉画作", level: ["green"] },
+          { text: "留住这些美丽的创作", level: ["blue"] },
+          { text: "为她烧去新的祝福", level: ["yellow"] },
+        ],
+        [
+          { text: "真心话", level: ["pink"] },
+          { text: "大冒险", level: ["yellow"] },
+          { text: "再来一局猜拳", level: ["-"] },
+        ],
+        [
+          { text: "在一切结束后,平淡的度过一生", level: ["green"] },
+          { text: "会一直向着目标努力下去", level: ["blue"] },
+          { text: "说不定,会回到梦想的起点", level: ["pink"] },
+        ],
+        [
+          { text: "让游希炫技", level: ["yellow"] },
+          { text: "不使用,讨论琴", level: ["green"] },
+          { text: "让游希弹一首曲子", level: ["pink"] },
         ],
       ],
     }

@@ -12,6 +12,112 @@ KR.data.push({
   ],
   scenes: [
     {
+      id: "amusement-park",
+      name: "游乐园",
+      dialogs: [
+        [
+          { text: "抒情流行歌", level: ["-"] },
+          { text: "激昂的进行曲", level: ["-"] },
+          { text: "动漫主题曲", level: ["pink"] },
+        ],
+        [
+          { text: "-", level: ["-"] },
+          { text: "不用很急,我会等你", level: ["-"] },
+          { text: "担心她的安全", level: ["green"] },
+        ],
+        [
+          { text: "意中人会骑着机车到来", level: ["-"] },
+          { text: "或许有恶作剧的企图", level: ["blue"] },
+          { text: "如同少女漫画一般", level: ["yellow"] },
+        ],
+        [
+          { text: "换购幽幽梦兰票", level: ["pink"] },
+          { text: "购买炫彩钻石票", level: ["-"] },
+          { text: "购买幻梦奇遇票", level: [""] },
+        ],
+        [
+          { text: "要不要看姐姐的魔术", level: ["-"] },
+          { text: "要不要吃冰淇淋", level: ["-"] },
+          { text: "深藏功与名", level: ["pink"] },
+        ],
+        [
+          { text: "投喂给她", level: ["blue"] },
+          { text: "等待她的投喂", level: ["pink"] },
+          { text: "用苹果糖碰杯", level: ["-"] },
+        ],
+        [
+          { text: "带后座的自行车", level: ["-"] },
+          { text: "双人自行车", level: ["pink"] },
+          { text: "单人自行车", level: ["-"] },
+        ],
+        [
+          { text: "点点自己的嘴角", level: ["pink"] },
+          { text: "帮她擦去", level: ["blue"] },
+          { text: "拍照留念", level: ["green"] },
+        ],
+        [
+          { text: "最前排", level: ["pink"] },
+          { text: "中间排", level: ["blue"] },
+          { text: "最后排", level: ["-"] },
+        ],
+        [
+          { text: "掠过天空的鸽群", level: ["green"] },
+          { text: "高速运行的过山车", level: ["yellow"] },
+          { text: "左右摇晃的充气人偶", level: ["blue"] },
+        ],
+        [
+          { text: "去国巫女", level: ["blue"] },
+          { text: "月海骑士", level: ["green"] },
+          { text: "-", level: ["-"] },
+        ],
+        [
+          { text: "采用凸显氛围感的远景", level: ["green"] },
+          { text: "采用专注人物的特写", level: ["pink"] },
+          { text: "抓住灵光一闪的巧思", level: ["-"] },
+        ],
+        [
+          { text: "使用小面额硬币", level: ["green"] },
+          { text: "使用中面额硬币", level: ["pink"] },
+          { text: "使用大面额硬币", level: ["blue"] },
+        ],
+        [
+          { text: "樱花水音铃", level: ["green"] },
+          { text: "梅花御守", level: ["blue"] },
+          { text: "铃兰御守", level: ["pink"] },
+        ],
+        [
+          { text: "终极大奖的抽取券", level: ["-"] },
+          { text: "小鹿玩偶", level: ["-"] },
+          { text: "宝船特饮两杯", level: ["pink"] },
+        ],
+        [
+          { text: "啊----", level: ["green"] },
+          { text: "高喊某人的名字", level: ["yellow"] },
+          { text: "-", level: ["-"] },
+        ],
+        [
+          { text: "在入口等她", level: ["green"] },
+          { text: "进迷宫找她", level: ["yellow"] },
+          { text: "寻找制高点", level: ["pink"] },
+        ],
+        [
+          { text: "带回家", level: ["green"] },
+          { text: "邮寄更有仪式感", level: ["blue"] },
+          { text: "永久存放更浪漫", level: ["pink"] },
+        ],
+        [
+          { text: "提起旋转木马......", level: ["-"] },
+          { text: "关于摩天轮......", level: ["green"] },
+          { text: "说到鬼屋......", level: ["yellow"] },
+        ],
+        [
+          { text: "是一种试炼......", level: ["-"] },
+          { text: "是一种营销......", level: ["-"] },
+          { text: "实践出真知......", level: ["pink"] },
+        ],
+      ],
+    },
+    {
       id: "shopping-plaza",
       name: "商业广场",
       dialogs: [
@@ -195,107 +301,6 @@ KR.data.push({
           { text: "梦见自己变成鱼", level: ["-"] },
           { text: "我不会做梦", level: ["blue"] },
           { text: "想和你在一个梦中", level: ["pink"] },
-        ],
-      ],
-    },
-    {
-      id: "amusement-park",
-      name: "游乐园",
-      dialogs: [
-        [
-          { text: "抒情流行歌", level: ["-"] },
-          { text: "激昂的进行曲", level: ["-"] },
-          { text: "动漫主题曲", level: ["pink"] },
-        ],
-        [
-          { text: "-", level: ["-"] },
-          { text: "不用很急,我会等你", level: ["-"] },
-          { text: "担心她的安全", level: ["green"] },
-        ],
-        [
-          { text: "意中人会骑着机车到来", level: ["-"] },
-          { text: "或许有恶作剧的企图", level: ["blue"] },
-          { text: "如同少女漫画一般", level: ["yellow"] },
-        ],
-        [
-          { text: "换购幽幽梦兰票", level: ["pink"] },
-          { text: "购买炫彩钻石票", level: ["-"] },
-          { text: "购买幻梦奇遇票", level: [""] },
-        ],
-        [
-          { text: "要不要看姐姐的魔术", level: ["-"] },
-          { text: "要不要吃冰淇淋", level: ["-"] },
-          { text: "深藏功与名", level: ["pink"] },
-        ],
-        [
-          { text: "投喂给她", level: ["blue"] },
-          { text: "等待她的投喂", level: ["pink"] },
-          { text: "用苹果糖碰杯", level: ["-"] },
-        ],
-        [
-          { text: "带后座的自行车", level: ["-"] },
-          { text: "双人自行车", level: ["pink"] },
-          { text: "单人自行车", level: ["-"] },
-        ],
-        [
-          { text: "点点自己的嘴角", level: ["pink"] },
-          { text: "帮她擦去", level: ["blue"] },
-          { text: "拍照留念", level: ["green"] },
-        ],
-        [
-          { text: "最前排", level: ["pink"] },
-          { text: "中间排", level: ["blue"] },
-          { text: "最后排", level: ["-"] },
-        ],
-        [
-          { text: "掠过天空的鸽群", level: ["green"] },
-          { text: "高速运行的过山车", level: ["yellow"] },
-          { text: "左右摇晃的充气人偶", level: ["blue"] },
-        ],
-        [
-          { text: "去国巫女", level: ["blue"] },
-          { text: "月海骑士", level: ["green"] },
-          { text: "-", level: ["-"] },
-        ],
-        [
-          { text: "采用凸显氛围感的远景", level: ["green"] },
-          { text: "采用专注人物的特写", level: ["pink"] },
-          { text: "抓住灵光一闪的巧思", level: ["-"] },
-        ],
-        [
-          { text: "使用小面额硬币", level: ["green"] },
-          { text: "使用中面额硬币", level: ["pink"] },
-          { text: "使用大面额硬币", level: ["blue"] },
-        ],
-        [
-          { text: "樱花水音铃", level: ["green"] },
-          { text: "梅花御守", level: ["blue"] },
-          { text: "铃兰御守", level: ["pink"] },
-        ],
-        [
-          { text: "终极大奖的抽取券", level: ["-"] },
-          { text: "小鹿玩偶", level: ["-"] },
-          { text: "宝船特饮两杯", level: ["pink"] },
-        ],
-        [
-          { text: "啊----", level: ["green"] },
-          { text: "高喊某人的名字", level: ["yellow"] },
-          { text: "-", level: ["-"] },
-        ],
-        [
-          { text: "在入口等她", level: ["green"] },
-          { text: "进迷宫找她", level: ["yellow"] },
-          { text: "寻找制高点", level: ["pink"] },
-        ],
-        [
-          { text: "带回家", level: ["green"] },
-          { text: "邮寄更有仪式感", level: ["blue"] },
-          { text: "永久存放更浪漫", level: ["pink"] },
-        ],
-        [
-          { text: "提起旋转木马......", level: ["-"] },
-          { text: "关于摩天轮......", level: ["green"] },
-          { text: "说到鬼屋......", level: ["yellow"] },
         ],
       ],
     }
