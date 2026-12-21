@@ -102,7 +102,12 @@
   function clearDialogSearch() { state.dialogQuery = ""; el.dialogSearch.value = ""; }
 
   function selectRole(id) {
-    if (id === state.roleId || !roleById.has(id)) return;
+    if (!roleById.has(id)) return;
+    // 对话页中点击左侧列表里当前选中的角色 → 返回该角色的场景列表
+    if (id === state.roleId) {
+      if (state.sceneId) goBack();
+      return;
+    }
     state.roleId = id; state.sceneId = null; clearDialogSearch();
     renderRoles(); renderScenes(); showSceneView(); writeHash();
   }

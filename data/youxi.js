@@ -110,6 +110,11 @@ KR.data.push({
           { text: "精致的日记本", level: ["green"] },
           { text: "粘性超强便签条", level: ["-"] },
         ],
+        [
+          { text: "其实我是娃娃机战神来的", level: ["pink"] },
+          { text: "这把跟了，听老大安排", level: ["-"] },
+          { text: "你我二人齐上，焉有一合之将", level: ["-"] },
+        ],
       ],
     },
     {
