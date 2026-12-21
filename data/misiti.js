@@ -102,13 +102,13 @@ KR.data.push({
         ],
         [
           { text: "做出双人舞的姿势", level: ["yellow"] },
-          { text: "完成了一个拥抱", level: ["-"] },
+          { text: "完成了一个拥抱", level: ["blue"] },
           { text: "互相对视", level: ["green"] },
         ],
         [
           { text: "想办法塞给摊主", level: ["blue"] },
           { text: "多买几张,照顾生意", level: ["yellow"] },
-          { text: "收下摊主的好意", level: ["-"] },
+          { text: "收下摊主的好意", level: ["green"] },
         ],
         [
           { text: "写自己和她的名字", level: ["blue"] },
