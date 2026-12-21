@@ -136,12 +136,12 @@ KR.data.push({
         ],
         [
           { text: "损坏之物也能重拾意义吗?", level: ["yellow"] },
-          { text: "维修,或许不只是修好", level: ["-"] },
+          { text: "维修,或许不只是修好", level: ["green"] },
           { text: "故障也是命运的一部分", level: ["blue"] },
         ],
         [
           { text: "一张耳钉贴纸", level: ["blue"] },
-          { text: "一沓古早小说集", level: ["-"] },
+          { text: "一沓古早小说集", level: ["yellow"] },
           { text: "一只破旧的换装娃娃", level: ["green"] },
         ],
         [
@@ -160,44 +160,59 @@ KR.data.push({
           { text: "为彼此写下一封慢递书信", level: ["yellow"] },
         ],
         [
-          { text: "雕一对拥抱小木人", level: ["-"] },
+          { text: "雕一对拥抱小木人", level: ["pink"] },
           { text: "和娜娜共雕一颗心", level: ["green"] },
           { text: "雕一支木簪", level: ["blue"] },
         ],
         [
-          { text: "给自己换换风格", level: ["-"] },
+          { text: "给自己换换风格", level: ["pink"] },
           { text: "寻找旧衣服的故事", level: ["blue"] },
           { text: "挑战,搭配之力!", level: ["yellow"] },
         ],
         [
-          { text: "和她一起参赛?", level: ["-"] },
+          { text: "和她一起参赛?", level: ["pink"] },
           { text: "说不定能做出一份不错的礼物......", level: ["green"] },
-          { text: "娜娜似乎有话要说", level: ["-"] },
+          { text: "娜娜似乎有话要说", level: ["yellow"] },
         ],
         [
-          { text: "一本答案之书", level: ["-"] },
+          { text: "一本答案之书", level: ["yellow"] },
           { text: "一只手工摇奖盒", level: ["green"] },
           { text: "一枚决策币", level: ["-"] },
         ],
         [
           { text: "在吧台品尝特饮", level: ["blue"] },
-          { text: "带娜娜进入舞池", level: ["-"] },
+          { text: "带娜娜进入舞池", level: ["yellow"] },
           { text: "她会不会不太适应?", level: ["pink"] },
         ],
         [
-          { text: "碰响我们手中的杯子", level: ["-"] },
+          { text: "碰响我们手中的杯子", level: ["blue"] },
           { text: "安静地等待魔术师的行动", level: ["yellow"] },
           { text: "这间旧工厂的命运会如何呢?", level: ["pink"] },
         ],
         [
           { text: "雨幕中的演出,很美", level: ["pink"] },
           { text: "打理她因落雨而凌乱的发丝", level: ["blue"] },
-          { text: "她穿的少,会冷吗......?", level: ["-"] },
+          { text: "她穿的少,会冷吗......?", level: ["yellow"] },
         ],
         [
           { text: "她似乎有些失落......", level: ["blue"] },
           { text: "投喂周围的鸽子", level: ["pink"] },
           { text: "一起来倒数吧", level: ["green"] },
+        ],
+        [
+          { text: "抬头看看", level: ["-"] },
+          { text: "左右转转", level: ["-"] },
+          { text: "呼喊她的名字", level: ["pink"] },
+        ],
+        [
+          { text: "等娜娜先画", level: ["-"] },
+          { text: "学习优秀作品，大展身手……?", level: ["-"] },
+          { text: "你一喷，我一喷", level: ["blue"] },
+        ],
+        [
+          { text: "挑选书架上的一本", level: ["-"] },
+          { text: "加入小孩子的故事会", level: ["blue"] },
+          { text: "想看的小说续集……到底在哪里……", level: ["-"] },
         ],
       ],
     },

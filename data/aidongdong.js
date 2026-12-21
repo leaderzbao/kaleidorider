@@ -183,7 +183,7 @@ KR.data.push({
         ],
         [
           { text: "吃大块的", level: ["yellow"] },
-          { text: "吃小块的", level: ["-"] },
+          { text: "吃小块的", level: ["pink"] },
           { text: "冻口夺食,我全都要!?", level: ["blue"] },
         ],
         [
@@ -200,6 +200,16 @@ KR.data.push({
           { text: "与艾冻冻并肩作战", level: ["yellow"] },
           { text: "当然是尽全力救她", level: ["-"] },
           { text: "奔赴终点,替她赢下游戏", level: ["blue"] },
+        ],
+        [
+          { text: "那就……恭敬不如从命?", level: ["-"] },
+          { text: "倒也没到想躺下的程度……", level: ["-"] },
+          { text: "懒人沙发才是正确之选", level: ["green"] },
+        ],
+        [
+          { text: "我会给你更好的", level: ["green"] },
+          { text: "让它变得更漂亮些吧", level: ["-"] },
+          { text: "确定是这个顺序吗?", level: ["-"] },
         ],
       ],
     },
