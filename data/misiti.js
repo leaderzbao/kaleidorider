@@ -115,6 +115,11 @@ KR.data.push({
           { text: "画今天的心情", level: ["yellow"] },
           { text: "画她的侧脸", level: ["pink"] },
         ],
+        [
+          { text: "没发生什么事吧？", level: ["blue"] },
+          { text: "睡得好吗？", level: ["yellow"] },
+          { text: "有没有想我？", level: ["-"] },
+        ],
       ],
     },
     {
@@ -127,7 +132,7 @@ KR.data.push({
           { text: "沿湖寻找她的身影", level: ["pink"] },
         ],
         [
-          { text: "去帐篷外坐一会", level: ["-"] },
+          { text: "去帐篷外坐一会", level: ["green"] },
           { text: "检查一下背包吧", level: ["yellow"] },
           { text: "闭上眼睛强迫自己入睡", level: ["-"] },
         ],
@@ -178,7 +183,7 @@ KR.data.push({
         ],
         [
           { text: "捉住飘落在米思媞头顶的叶片", level: ["-"] },
-          { text: "寻找四叶草做成的戒指", level: ["blue"] },
+          { text: "寻找四叶草做成的戒指", level: ["pink"] },
           { text: "尝试吹响草叶", level: ["blue"] },
         ],
         [
@@ -200,6 +205,26 @@ KR.data.push({
           { text: "-", level: ["-"] },
           { text: "提出和米思媞一起行动", level: ["green"] },
           { text: "那边的路似乎亮一点......要么我们......", level: ["blue"] },
+        ],
+        [
+          { text: "柠檬碳酸汽水", level: ["-"] },
+          { text: "一袋烤鱼干", level: ["pink"] },
+          { text: "超·增肌奶酪棒", level: ["-"] },
+        ],
+        [
+          { text: "朗声打招呼靠近", level: ["blue"] },
+          { text: "为表歉意，买礼物送她", level: ["-"] },
+          { text: "自后靠近出其不意", level: ["-"] },
+        ],
+        [
+          { text: "“笑一下，米思媞？”", level: ["pink"] },
+          { text: "“我不习惯拍照，只拍风景可以吗？”", level: ["-"] },
+          { text: "“不如一起合影吧？”", level: ["-"] },
+        ],
+        [
+          { text: "感受此刻的静谧", level: ["-"] },
+          { text: "试着让萤火虫落入掌心", level: ["green"] },
+          { text: "留意那些属于避难所的痕迹", level: ["-"] },
         ],
       ],
     }

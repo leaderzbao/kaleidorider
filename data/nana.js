@@ -177,7 +177,7 @@ KR.data.push({
         [
           { text: "一本答案之书", level: ["yellow"] },
           { text: "一只手工摇奖盒", level: ["green"] },
-          { text: "一枚决策币", level: ["-"] },
+          { text: "一枚决策币", level: ["pink"] },
         ],
         [
           { text: "在吧台品尝特饮", level: ["blue"] },

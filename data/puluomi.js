@@ -120,7 +120,7 @@ KR.data.push({
       name: "游乐园",
       dialogs: [
         [
-          { text: "率先提出给彼此打打气", level: ["-"] },
+          { text: "率先提出给彼此打打气", level: ["pink"] },
           { text: "调侃一下缓和气氛", level: ["green"] },
           { text: "来都来了鼓起勇气往前冲", level: ["-"] },
         ],
@@ -209,6 +209,16 @@ KR.data.push({
           { text: "选择并排的两只木马", level: ["yellow"] },
           { text: "让普罗米先选", level: ["green"] },
         ],
+        [
+          { text: "拿起被紫色绸布盖住的神秘水晶球", level: ["yellow"] },
+          { text: "选中巫女同款洗手液", level: ["-"] },
+          { text: "坚持原则只逛不买", level: ["pink"] },
+        ],
+        [
+          { text: "和她聊聊今天的想法", level: ["-"] },
+          { text: "拉她一起看飞翔的白鸽", level: ["pink"] },
+          { text: "和她探讨城堡中的生活", level: ["-"] },
+        ],
       ],
     },
     {
@@ -227,7 +237,7 @@ KR.data.push({
         ],
         [
           { text: "我喝,我大口喝", level: ["pink"] },
-          { text: "分一半水给她", level: ["-"] },
+          { text: "分一半水给她", level: ["blue"] },
           { text: "让她拿备用矿泉水", level: ["-"] },
         ],
         [
@@ -251,7 +261,7 @@ KR.data.push({
           { text: "假装受伤", level: ["green"] },
         ],
         [
-          { text: "迟疑地道谢", level: ["-"] },
+          { text: "迟疑地道谢", level: ["pink"] },
           { text: "为什么是石头?", level: ["green"] },
           { text: "索要更多石头", level: ["-"] },
         ],
@@ -309,6 +319,21 @@ KR.data.push({
           { text: "和她一起躺下吧", level: ["pink"] },
           { text: "教她辨认花朵的种类", level: ["green"] },
           { text: "将叶子盖在她的脸上", level: ["yellow"] },
+        ],
+        [
+          { text: "拍浪漫的星空", level: ["-"] },
+          { text: "拍闪烁的城市", level: ["-"] },
+          { text: "拍下她的侧脸", level: ["pink"] },
+        ],
+        [
+          { text: "立即道歉", level: ["-"] },
+          { text: "解释迟到原因", level: ["-"] },
+          { text: "极速前进", level: ["yellow"] },
+        ],
+        [
+          { text: "是水下世界", level: ["-"] },
+          { text: "只是倒影", level: ["-"] },
+          { text: "万一我们才是倒影呢？", level: ["yellow"] },
         ],
       ],
     }
