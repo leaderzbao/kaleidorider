@@ -152,7 +152,7 @@ KR.data.push({
           { text: "宝船特饮两杯", level: ["blue"] },
         ],
         [
-          { text: "是一种试炼......", level: ["-"] },
+          { text: "是一种试炼......", level: ["green"] },
           { text: "是一种营销......", level: ["blue"] },
           { text: "实践出真知......", level: ["pink"] },
         ],

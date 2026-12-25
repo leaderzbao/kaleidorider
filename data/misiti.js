@@ -142,7 +142,7 @@ KR.data.push({
           { text: "默默站在她的旁边一起观看地图", level: ["green"] },
         ],
         [
-          { text: "如实告诉她", level: ["-"] },
+          { text: "如实告诉她", level: ["yellow"] },
           { text: "岔开话题", level: ["blue"] },
           { text: "-", level: ["pink"] },
         ],
@@ -207,7 +207,7 @@ KR.data.push({
           { text: "那边的路似乎亮一点......要么我们......", level: ["blue"] },
         ],
         [
-          { text: "柠檬碳酸汽水", level: ["-"] },
+          { text: "柠檬碳酸汽水", level: ["green"] },
           { text: "一袋烤鱼干", level: ["pink"] },
           { text: "超·增肌奶酪棒", level: ["-"] },
         ],
@@ -219,12 +219,22 @@ KR.data.push({
         [
           { text: "“笑一下，米思媞？”", level: ["pink"] },
           { text: "“我不习惯拍照，只拍风景可以吗？”", level: ["-"] },
-          { text: "“不如一起合影吧？”", level: ["-"] },
+          { text: "“不如一起合影吧？”", level: ["blue"] },
         ],
         [
           { text: "感受此刻的静谧", level: ["-"] },
           { text: "试着让萤火虫落入掌心", level: ["green"] },
           { text: "留意那些属于避难所的痕迹", level: ["-"] },
+        ],
+        [
+          { text: "在洞外守候", level: ["-"] },
+          { text: "“树洞里的精灵，可以实现我的愿望吗？”", level: ["pink"] },
+          { text: "随她一同钻入洞中", level: ["-"] },
+        ],
+        [
+          { text: "教教我吧，米思媞老师！", level: ["-"] },
+          { text: "来比试吧，米思媞选手！", level: ["-"] },
+          { text: "很喜欢吗？米思媞同学", level: ["blue"] },
         ],
       ],
     }

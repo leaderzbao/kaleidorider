@@ -67,7 +67,7 @@ KR.data.push({
         [
           { text: "可不能错过海豚表演", level: ["green","yellow"] },
           { text: "“海底隧道”项目听起来更吸引人", level: ["blue"] },
-          { text: "我是时间管理大师", level: ["-","-"] },
+          { text: "我是时间管理大师", level: ["yellow"] },
         ],
         [
           { text: "后排划水的斑海豹员工", level: ["yellow"] },
@@ -81,7 +81,7 @@ KR.data.push({
         ],
         [
           { text: "饲养员的潜水装备", level: ["green"] },
-          { text: "投喂的食物......", level: ["-","-"] },
+          { text: "投喂的食物......", level: ["yellow"] },
           { text: "拥挤的鱼群", level: ["blue","green"] },
         ],
         [
@@ -110,8 +110,13 @@ KR.data.push({
         ],
         [
           { text: "早已抵达", level: ["green"] },
-          { text: "恰好抵达", level: ["-"] },
+          { text: "恰好抵达", level: ["pink"] },
           { text: "难道还没到?", level: ["-"] },
+        ],
+        [
+          { text: "买！", level: ["pink"] },
+          { text: "询问娜娜的意见", level: ["-"] },
+          { text: "为了巴士的收支平衡……", level: ["-"] },
         ],
       ],
     },
@@ -236,7 +241,7 @@ KR.data.push({
           { text: "还是普通的票好一些", level: ["blue"] },
         ],
         [
-          { text: "鼓励娜娜去拍", level: ["-"] },
+          { text: "鼓励娜娜去拍", level: ["pink"] },
           { text: "不着急决定,问问娜娜的意见", level: ["blue"] },
           { text: "好机会,来合影吧", level: ["yellow"] },
         ],
@@ -256,7 +261,7 @@ KR.data.push({
           { text: "相信魔术师的直觉", level: ["pink"] },
         ],
         [
-          { text: "等下可不能笑我啊!", level: ["-"] },
+          { text: "等下可不能笑我啊!", level: ["pink"] },
           { text: "我们也买一张?", level: ["yellow"] },
           { text: "放轻松,魔术师小姐~", level: ["blue"] },
         ],
