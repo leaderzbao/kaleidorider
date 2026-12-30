@@ -288,7 +288,7 @@ KR.data.push({
           { text: "远远观望", level: ["blue"] },
         ],
         [
-          { text: "准备吓唬她", level: ["-"] },
+          { text: "准备吓唬她", level: ["yellow"] },
           { text: "适时提醒她", level: ["green"] },
           { text: "假装被鲨鱼吓到", level: ["blue"] },
         ],
@@ -311,6 +311,16 @@ KR.data.push({
           { text: "梦见自己变成鱼", level: ["-"] },
           { text: "我不会做梦", level: ["blue"] },
           { text: "想和你在一个梦中", level: ["pink"] },
+        ],
+        [
+          { text: "揽住她的肩膀", level: ["-"] },
+          { text: "牵住她的手", level: ["yellow"] },
+          { text: "提议另走路径", level: ["-"] },
+        ],
+        [
+          { text: "藏在鲸鱼肋骨的缝隙处", level: ["-"] },
+          { text: "藏在鲸鱼尾骨后", level: ["-"] },
+          { text: "藏在艾冻冻面前的骨头后", level: ["pink"] },
         ],
       ],
     }

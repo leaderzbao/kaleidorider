@@ -152,7 +152,7 @@ KR.data.push({
           { text: "是一辆车", level: ["blue"] },
         ],
         [
-          { text: "向她身上泼一捧水", level: ["-"] },
+          { text: "向她身上泼一捧水", level: ["yellow"] },
           { text: "试一试徒手抓鱼", level: ["pink"] },
           { text: "尝试寻找古化石", level: ["green"] },
         ],
@@ -213,12 +213,12 @@ KR.data.push({
         ],
         [
           { text: "朗声打招呼靠近", level: ["blue"] },
-          { text: "为表歉意，买礼物送她", level: ["-"] },
-          { text: "自后靠近出其不意", level: ["-"] },
+          { text: "为表歉意，买礼物送她", level: ["yellow"] },
+          { text: "自后靠近出其不意", level: ["green"] },
         ],
         [
           { text: "“笑一下，米思媞？”", level: ["pink"] },
-          { text: "“我不习惯拍照，只拍风景可以吗？”", level: ["-"] },
+          { text: "“我不习惯拍照，只拍风景可以吗？”", level: ["yellow"] },
           { text: "“不如一起合影吧？”", level: ["blue"] },
         ],
         [
@@ -227,14 +227,125 @@ KR.data.push({
           { text: "留意那些属于避难所的痕迹", level: ["-"] },
         ],
         [
-          { text: "在洞外守候", level: ["-"] },
+          { text: "在洞外守候", level: ["blue"] },
           { text: "“树洞里的精灵，可以实现我的愿望吗？”", level: ["pink"] },
-          { text: "随她一同钻入洞中", level: ["-"] },
+          { text: "随她一同钻入洞中", level: ["green"] },
         ],
         [
           { text: "教教我吧，米思媞老师！", level: ["-"] },
-          { text: "来比试吧，米思媞选手！", level: ["-"] },
+          { text: "来比试吧，米思媞选手！", level: ["yellow"] },
           { text: "很喜欢吗？米思媞同学", level: ["blue"] },
+        ],
+      ],
+    },
+    {
+      id: "amusement-park",
+      name: "游乐园",
+      dialogs: [
+        [
+          { text: "再等一会儿", level: ["yellow"] },
+          { text: "……难道是周边害人?", level: ["-"] },
+          { text: "美食是最好的诱饵", level: ["-"] },
+        ],
+        [
+          { text: "偷拍此刻的她", level: ["pink"] },
+          { text: "拍下她骑马的英姿", level: ["blue"] },
+          { text: "在双人马车车内合照", level: ["green"] },
+        ],
+        [
+          { text: "技术改变生活", level: ["blue"] },
+          { text: "“其实我们已经……”", level: ["-"] },
+          { text: "我懂，经典的要来了", level: ["green"] },
+        ],
+        [
+          { text: "手边……好像……", level: ["green"] },
+          { text: "布景穿帮了吧?", level: ["blue"] },
+          { text: "古人云，危机亦是机遇", level: ["pink"] },
+        ],
+        [
+          { text: "你在前我在后", level: ["pink"] },
+          { text: "你的意思是……有双人木马?", level: ["green"] },
+          { text: "并排的两匹", level: ["blue"] },
+        ],
+        [
+          { text: "实现她的愿望", level: ["yellow"] },
+          { text: "-", level: ["-"] },
+          { text: "交由她来决定", level: ["green"] },
+        ],
+        [
+          { text: "园规：午夜前必须离开", level: ["yellow"] },
+          { text: "那位神秘的设计师", level: ["-"] },
+          { text: "乐园的诞生始末", level: ["green"] },
+        ],
+        [
+          { text: "果茶店", level: ["blue"] },
+          { text: "章鱼烧小铺", level: ["pink"] },
+          { text: "关东煮摊位", level: ["yellow"] },
+        ],
+        [
+          { text: "占卜感情", level: ["blue"] },
+          { text: "占卜事业", level: ["-"] },
+          { text: "占卜……运气。", level: ["-"] },
+        ],
+        [
+          { text: "-", level: ["-"] },
+          { text: "旋转的摩天轮", level: ["yellow"] },
+          { text: "主动靠过来的米思媞……果然很少见。", level: ["green"] },
+        ],
+        [
+          { text: "迎接毛绒天堂", level: ["blue"] },
+          { text: "留影纪念", level: ["-"] },
+          { text: "同类……相吸?", level: ["yellow"] },
+        ],
+        [
+          { text: "抵抗，必须抵抗", level: ["pink"] },
+          { text: "劝导，应该劝导", level: ["green"] },
+          { text: "我也要洗吗?", level: ["yellow"] },
+        ],
+        [
+          { text: "警惕的魔法师小羊", level: ["yellow"] },
+          { text: "忙碌的机械师小狗", level: ["-"] },
+          { text: "破产的……枭诈巨贾", level: ["pink"] },
+        ],
+        [
+          { text: "触碰做旧留声机", level: ["pink"] },
+          { text: "戳弄幽灵娃娃", level: ["yellow"] },
+          { text: "拿起蜡烛摆件", level: ["green"] },
+        ],
+        [
+          { text: "椰汁还是椰奶", level: ["yellow"] },
+          { text: "…………好爽。", level: ["-"] },
+          { text: "如果我们是宝船上的水手", level: ["-"] },
+        ],
+        [
+          { text: "船长与大副", level: ["pink"] },
+          { text: "那当然是泰坦——", level: ["yellow"] },
+          { text: "-", level: ["-"] },
+        ],
+        [
+          { text: "这溢价能忍?", level: ["pink"] },
+          { text: "男人，要当断则断", level: ["yellow"] },
+          { text: "听听巨贾的推销", level: ["green"] },
+        ],
+        [
+          { text: "急流勇退也是高手", level: ["blue"] },
+          { text: "如果，我是说如果", level: ["-"] },
+          { text: "“领航员，害怕啦?”", level: ["pink"] },
+        ],
+        [
+          { text: "“这个像你！”", level: ["pink"] },
+          { text: "这个像她……", level: ["-"] },
+          { text: "就没有更像样的吗", level: ["-"] },
+        ],
+        [
+          { text: "许愿", level: ["blue"] },
+          { text: "呐喊解压", level: ["-"] },
+          { text: "如果情绪有颜色", level: ["green"] },
+        ],
+        [
+          { text: "木桶投掷", level: ["-"] },
+          { text: "双人绳结", level: ["blue"] },
+          { text: "平衡板挑战", level: ["-"] },
         ],
       ],
     }

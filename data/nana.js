@@ -247,7 +247,7 @@ KR.data.push({
         ],
         [
           { text: "效率为上,先把路线摸清", level: ["blue"] },
-          { text: "放慢脚步,欣赏风景", level: ["pink"] },
+          { text: "放慢脚步,欣赏风景", level: ["yellow"] },
           { text: "问问娜娜的看法", level: ["green"] },
         ],
         [
@@ -271,7 +271,7 @@ KR.data.push({
           { text: "登上宝船!", level: ["green"] },
         ],
         [
-          { text: "佩剑特别款", level: ["-"] },
+          { text: "佩剑特别款", level: ["yellow"] },
           { text: "可爱圆耳朵款", level: ["green"] },
           { text: "直接请娜娜来挑选", level: ["-"] },
         ],
@@ -309,6 +309,16 @@ KR.data.push({
           { text: "坦率承认手有点疼", level: ["green"] },
           { text: "用玩笑缓和气氛", level: ["-"] },
           { text: "顺势提议换一条人少的路", level: ["blue"] },
+        ],
+        [
+          { text: "选中可爱的兔子头箍", level: ["-"] },
+          { text: "她是想看我戴吗……?", level: ["blue"] },
+          { text: "请店员进行款式推荐", level: ["-"] },
+        ],
+        [
+          { text: "顺势应下，再挑一个", level: ["-"] },
+          { text: "试试看跟工作人员砍价", level: ["-"] },
+          { text: "告别推销！忍住诱惑！", level: ["blue"] },
         ],
       ],
     }

@@ -225,7 +225,7 @@ KR.data.push({
         [
           { text: "按照原计划去排队", level: ["-"] },
           { text: "去街头live", level: ["yellow"] },
-          { text: "分头行动", level: ["-"] },
+          { text: "分头行动", level: ["blue"] },
         ],
         [
           { text: "不如听她哼完吧", level: ["yellow"] },
@@ -301,6 +301,26 @@ KR.data.push({
           { text: "让游希炫技", level: ["yellow"] },
           { text: "不使用,讨论琴", level: ["green"] },
           { text: "让游希弹一首曲子", level: ["pink"] },
+        ],
+        [
+          { text: "询问迟到原因", level: ["-"] },
+          { text: "趁机调侃", level: ["pink"] },
+          { text: "算啦，不计较", level: ["-"] },
+        ],
+        [
+          { text: "哪来的路人，别惹我家孩子", level: ["blue"] },
+          { text: "真不好意思总之就这么婉拒掉吧", level: ["-"] },
+          { text: "听live的话，我有更好的选择", level: ["-"] },
+        ],
+        [
+          { text: "把面包都喂鸽子", level: ["green"] },
+          { text: "买鸽子粮喂", level: ["-"] },
+          { text: "不喂鸽子", level: ["-"] },
+        ],
+        [
+          { text: "也许这是博物馆的隐藏boss", level: ["yellow"] },
+          { text: "也许是有人拿错了", level: ["-"] },
+          { text: "也许是个特殊装置", level: ["-"] },
         ],
       ],
     }

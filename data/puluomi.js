@@ -246,11 +246,6 @@ KR.data.push({
           { text: "我来教教你", level: ["-"] },
         ],
         [
-          { text: "是人画的", level: ["-"] },
-          { text: "是自然形成的", level: ["-"] },
-          { text: "是神秘生物的标记", level: ["yellow"] },
-        ],
-        [
           { text: "普罗米---起床啦---", level: ["pink"] },
           { text: "晃晃她的肩膀", level: ["yellow"] },
           { text: "再休息一会也不错?", level: ["-"] },
@@ -263,10 +258,10 @@ KR.data.push({
         [
           { text: "迟疑地道谢", level: ["pink"] },
           { text: "为什么是石头?", level: ["green"] },
-          { text: "索要更多石头", level: ["-"] },
+          { text: "索要更多石头", level: ["yellow"] },
         ],
         [
-          { text: "交给附近的工作人员", level: ["-"] },
+          { text: "交给附近的工作人员", level: ["green"] },
           { text: "放回窝里", level: ["blue"] },
           { text: "寻找亲鸟", level: ["-"] },
         ],
@@ -331,7 +326,7 @@ KR.data.push({
           { text: "极速前进", level: ["yellow"] },
         ],
         [
-          { text: "是水下世界", level: ["-"] },
+          { text: "是水下世界", level: ["pink"] },
           { text: "只是倒影", level: ["-"] },
           { text: "万一我们才是倒影呢？", level: ["yellow"] },
         ],
