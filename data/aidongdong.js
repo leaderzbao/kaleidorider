@@ -211,6 +211,11 @@ KR.data.push({
           { text: "让它变得更漂亮些吧", level: ["-"] },
           { text: "确定是这个顺序吗?", level: ["-"] },
         ],
+        [
+          { text: "唯有祈祷", level: ["-"] },
+          { text: "猛攻乌云！", level: ["yellow"] },
+          { text: "它只是个娃娃，不过……", level: ["-"] },
+        ],
       ],
     },
     {

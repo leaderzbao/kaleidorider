@@ -182,7 +182,7 @@ KR.data.push({
           { text: "还是自己散步更有趣吧", level: ["blue"] },
         ],
         [
-          { text: "捉住飘落在米思媞头顶的叶片", level: ["-"] },
+          { text: "捉住飘落在米思媞头顶的叶片", level: ["green"] },
           { text: "寻找四叶草做成的戒指", level: ["pink"] },
           { text: "尝试吹响草叶", level: ["blue"] },
         ],
@@ -222,7 +222,7 @@ KR.data.push({
           { text: "“不如一起合影吧？”", level: ["blue"] },
         ],
         [
-          { text: "感受此刻的静谧", level: ["-"] },
+          { text: "感受此刻的静谧", level: ["yellow"] },
           { text: "试着让萤火虫落入掌心", level: ["green"] },
           { text: "留意那些属于避难所的痕迹", level: ["-"] },
         ],
@@ -232,7 +232,7 @@ KR.data.push({
           { text: "随她一同钻入洞中", level: ["green"] },
         ],
         [
-          { text: "教教我吧，米思媞老师！", level: ["-"] },
+          { text: "教教我吧，米思媞老师！", level: ["green"] },
           { text: "来比试吧，米思媞选手！", level: ["yellow"] },
           { text: "很喜欢吗？米思媞同学", level: ["blue"] },
         ],
@@ -288,7 +288,7 @@ KR.data.push({
           { text: "占卜……运气。", level: ["-"] },
         ],
         [
-          { text: "-", level: ["-"] },
+          { text: "振翅的白鸽", level: ["blue"] },
           { text: "旋转的摩天轮", level: ["yellow"] },
           { text: "主动靠过来的米思媞……果然很少见。", level: ["green"] },
         ],
@@ -304,7 +304,7 @@ KR.data.push({
         ],
         [
           { text: "警惕的魔法师小羊", level: ["yellow"] },
-          { text: "忙碌的机械师小狗", level: ["-"] },
+          { text: "忙碌的机械师小狗", level: ["blue"] },
           { text: "破产的……枭诈巨贾", level: ["pink"] },
         ],
         [
@@ -315,7 +315,7 @@ KR.data.push({
         [
           { text: "椰汁还是椰奶", level: ["yellow"] },
           { text: "…………好爽。", level: ["-"] },
-          { text: "如果我们是宝船上的水手", level: ["-"] },
+          { text: "如果我们是宝船上的水手", level: ["green"] },
         ],
         [
           { text: "船长与大副", level: ["pink"] },
@@ -329,12 +329,12 @@ KR.data.push({
         ],
         [
           { text: "急流勇退也是高手", level: ["blue"] },
-          { text: "如果，我是说如果", level: ["-"] },
+          { text: "如果，我是说如果", level: ["green"] },
           { text: "“领航员，害怕啦?”", level: ["pink"] },
         ],
         [
           { text: "“这个像你！”", level: ["pink"] },
-          { text: "这个像她……", level: ["-"] },
+          { text: "这个像她……", level: ["green"] },
           { text: "就没有更像样的吗", level: ["-"] },
         ],
         [
